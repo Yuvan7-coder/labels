@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+      <title></title>
+</head>
+<body>
+      <form>
+            <fieldset>
+                  <legend>Form Submission</legend>
+           <label> Name: </label><input type="text" name=""><br>
+           <label> Email ID:</label><input type="text" name=""><br>      
+           <label> Contact no.:</label><input type="password" name=""><br>
+           <label>Gender:</label><input type="checkbox" name="">Female<input type="checkbox" name="">Male<br>
+           <label>Country</label> 
+           <select>
+           <option> India</option>
+           <option>China</option>
+           <option>Japan</option>
+            </select><br>
+            <label>Favourite City</label>
+            <select>
+            <option>Delhi</option>
+            <option>Mumbai</option>
+            <option>Pune</option>
+            </select>
+<button> Submit </button>
+</fieldset>
+</form>
+</body>
+</html>
